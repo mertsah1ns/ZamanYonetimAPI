@@ -1,0 +1,856 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\docker-compose.yaml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:docker-compose.yaml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\obj\\Debug\\net9.0\\ZamanYonetimi.API.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net9.0\\ZamanYonetimi.API.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\obj\\Debug\\net9.0\\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net9.0\\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\helpers\\mappinghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:helpers\\mappinghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\dtos\\meetingdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\dtos\\meetingdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\controllers\\meetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:controllers\\meetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\middleware\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:middleware\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\helpers\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:helpers\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\dtos\\timeentrydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\dtos\\timeentrydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\dtos\\timeblockdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\dtos\\timeblockdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\dtos\\taskdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\dtos\\taskdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\dtos\\projectdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\dtos\\projectdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\dtos\\notedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\dtos\\notedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\dtos\\categorydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\dtos\\categorydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\dtos\\calendardtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\dtos\\calendardtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\migrations\\20251116205750_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:migrations\\20251116205750_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\timeblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\timeblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\timeentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\timeentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\habit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\habit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\goal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\goal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\calendarevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\calendarevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\controllers\\calendarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:controllers\\calendarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\controllers\\timeentriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:controllers\\timeentriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\controllers\\timeblockscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:controllers\\timeblockscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\controllers\\habitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:controllers\\habitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:models\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\migrations\\20260112120611_pendingchangesfix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:migrations\\20260112120611_pendingchangesfix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\zamanyonetimi.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:zamanyonetimi.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|d:\\dersler\\tez\\zamanyonetimi\\back-end\\zamanyonetimi.api\\zamanyonetimi.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{F30A82C5-E883-A763-F218-368BADED1824}|ZamanYonetimi.API.csproj|solutionrelative:zamanyonetimi.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 182,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAIYIAAAAAAAAAAApwIwIAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-01-21T22:25:56.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": ".NETCoreApp,Version=v9.0.AssemblyAttributes.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\obj\\Debug\\net9.0\\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net9.0\\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\obj\\Debug\\net9.0\\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs",
+              "RelativeToolTip": "obj\\Debug\\net9.0\\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T22:21:43.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ValidationHelper.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Helpers\\ValidationHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\ValidationHelper.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Helpers\\ValidationHelper.cs",
+              "RelativeToolTip": "Helpers\\ValidationHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T07:40:50.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Helpers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\PasswordHelper.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Helpers\\PasswordHelper.cs",
+              "RelativeToolTip": "Helpers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:57:58.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:57:24.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MappingHelper.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Helpers\\MappingHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\MappingHelper.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Helpers\\MappingHelper.cs",
+              "RelativeToolTip": "Helpers\\MappingHelper.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAwKcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:40:56.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Middleware\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "Middleware\\GlobalExceptionHandler.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Middleware\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "Middleware\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T04:40:28.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "docker-compose.yaml",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\docker-compose.yaml",
+              "RelativeDocumentMoniker": "docker-compose.yaml",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\docker-compose.yaml",
+              "RelativeToolTip": "docker-compose.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-01-12T11:19:19.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ZamanYonetimi.API.AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\obj\\Debug\\net9.0\\ZamanYonetimi.API.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net9.0\\ZamanYonetimi.API.AssemblyInfo.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\obj\\Debug\\net9.0\\ZamanYonetimi.API.AssemblyInfo.cs",
+              "RelativeToolTip": "obj\\Debug\\net9.0\\ZamanYonetimi.API.AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T22:21:51.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MeetingsController.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\MeetingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MeetingsController.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\MeetingsController.cs",
+              "RelativeToolTip": "Controllers\\MeetingsController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAgwFYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:33:16.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MeetingDTOs.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\MeetingDTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\MeetingDTOs.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\MeetingDTOs.cs",
+              "RelativeToolTip": "Models\\DTOs\\MeetingDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T21:44:45.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Services\\JwtService.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Services\\JwtService.cs",
+              "RelativeToolTip": "Services\\JwtService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T09:59:00.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Meeting.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Meeting.cs",
+              "RelativeDocumentMoniker": "Models\\Meeting.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Meeting.cs",
+              "RelativeToolTip": "Models\\Meeting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:37:22.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TimeEntryDTOs.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\TimeEntryDTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\TimeEntryDTOs.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\TimeEntryDTOs.cs",
+              "RelativeToolTip": "Models\\DTOs\\TimeEntryDTOs.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwBEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:42:37.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:06:00.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TimeBlockDTOs.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\TimeBlockDTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\TimeBlockDTOs.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\TimeBlockDTOs.cs",
+              "RelativeToolTip": "Models\\DTOs\\TimeBlockDTOs.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA6wB0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T21:45:03.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwE8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:58:01.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProjectDTOs.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\ProjectDTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\ProjectDTOs.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\ProjectDTOs.cs",
+              "RelativeToolTip": "Models\\DTOs\\ProjectDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T21:44:55.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NoteDTOs.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\NoteDTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\NoteDTOs.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\NoteDTOs.cs",
+              "RelativeToolTip": "Models\\DTOs\\NoteDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T21:44:53.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CategoryDTOs.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\CategoryDTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\CategoryDTOs.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\CategoryDTOs.cs",
+              "RelativeToolTip": "Models\\DTOs\\CategoryDTOs.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T21:44:42.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CalendarDTOs.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\CalendarDTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\CalendarDTOs.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\CalendarDTOs.cs",
+              "RelativeToolTip": "Models\\DTOs\\CalendarDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T21:44:37.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-16T20:57:23.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Goal.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Goal.cs",
+              "RelativeDocumentMoniker": "Models\\Goal.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Goal.cs",
+              "RelativeToolTip": "Models\\Goal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:37:14.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TaskDTOs.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\TaskDTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\TaskDTOs.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\TaskDTOs.cs",
+              "RelativeToolTip": "Models\\DTOs\\TaskDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:42:36.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-12T12:04:28.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "appsettings.Production.json",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\appsettings.Production.json",
+              "RelativeToolTip": "appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-12T12:04:21.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251116205750_mig1.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Migrations\\20251116205750_mig1.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251116205750_mig1.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Migrations\\20251116205750_mig1.cs",
+              "RelativeToolTip": "Migrations\\20251116205750_mig1.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAQwHIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:57:50.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-12T08:49:20.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:38:17.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TimeEntry.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\TimeEntry.cs",
+              "RelativeDocumentMoniker": "Models\\TimeEntry.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\TimeEntry.cs",
+              "RelativeToolTip": "Models\\TimeEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:38:09.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TimeBlock.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\TimeBlock.cs",
+              "RelativeDocumentMoniker": "Models\\TimeBlock.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\TimeBlock.cs",
+              "RelativeToolTip": "Models\\TimeBlock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:38:00.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Task.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "Models\\Task.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Task.cs",
+              "RelativeToolTip": "Models\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:37:49.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Project.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "Models\\Project.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Project.cs",
+              "RelativeToolTip": "Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:35:38.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Note.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Note.cs",
+              "RelativeDocumentMoniker": "Models\\Note.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Note.cs",
+              "RelativeToolTip": "Models\\Note.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T05:06:02.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Habit.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Habit.cs",
+              "RelativeDocumentMoniker": "Models\\Habit.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Habit.cs",
+              "RelativeToolTip": "Models\\Habit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:33:01.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\.editorconfig",
+              "RelativeDocumentMoniker": ".editorconfig",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\.editorconfig",
+              "RelativeToolTip": ".editorconfig",
+              "ViewState": "AgIAAOoAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-21T20:56:21.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CalendarEvent.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\CalendarEvent.cs",
+              "RelativeDocumentMoniker": "Models\\CalendarEvent.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\CalendarEvent.cs",
+              "RelativeToolTip": "Models\\CalendarEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:32:59.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Common\\BaseEntity.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:36:03.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CalendarController.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\CalendarController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CalendarController.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\CalendarController.cs",
+              "RelativeToolTip": "Controllers\\CalendarController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:44:34.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAwwEUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:42:41.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TimeEntriesController.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\TimeEntriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TimeEntriesController.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\TimeEntriesController.cs",
+              "RelativeToolTip": "Controllers\\TimeEntriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:45:26.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TimeBlocksController.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\TimeBlocksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TimeBlocksController.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\TimeBlocksController.cs",
+              "RelativeToolTip": "Controllers\\TimeBlocksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:45:26.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectsController.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAwwCIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:45:16.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TasksController.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "Controllers\\TasksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:45:17.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "HabitsController.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\HabitsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HabitsController.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\HabitsController.cs",
+              "RelativeToolTip": "Controllers\\HabitsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:45:14.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T20:45:12.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "NotesController.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\NotesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NotesController.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Controllers\\NotesController.cs",
+              "RelativeToolTip": "Controllers\\NotesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:33:14.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T09:58:59.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AuthDTOs.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\AuthDTOs.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\AuthDTOs.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Models\\DTOs\\AuthDTOs.cs",
+              "RelativeToolTip": "Models\\DTOs\\AuthDTOs.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:58:28.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20260112120611_PendingChangesFix.cs",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Migrations\\20260112120611_PendingChangesFix.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260112120611_PendingChangesFix.cs",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\Migrations\\20260112120611_PendingChangesFix.cs",
+              "RelativeToolTip": "Migrations\\20260112120611_PendingChangesFix.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T12:06:11.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ZamanYonetimi.API.csproj",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\ZamanYonetimi.API.csproj",
+              "RelativeDocumentMoniker": "ZamanYonetimi.API.csproj",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\ZamanYonetimi.API.csproj",
+              "RelativeToolTip": "ZamanYonetimi.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-12T11:28:43.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ZamanYonetimi.API",
+              "DocumentMoniker": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\ZamanYonetimi.API.csproj",
+              "RelativeDocumentMoniker": "ZamanYonetimi.API.csproj",
+              "ToolTip": "D:\\dersler\\tez\\ZamanYonetimi\\back-end\\ZamanYonetimi.API\\ZamanYonetimi.API.csproj",
+              "RelativeToolTip": "ZamanYonetimi.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T07:32:01.212Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
