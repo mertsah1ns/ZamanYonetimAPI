@@ -1,4 +1,4 @@
-# ⏰ Zaman Yönetimi Uygulaması
+#  Zaman Yönetimi Uygulaması
 
 <div align="center">
 
@@ -28,15 +28,15 @@ Modern ve kullanıcı dostu bir zaman yönetimi uygulaması. Görevler, notlar, 
 - [Katkıda Bulunma](#-katkıda-bulunma)
 - [Lisans](#-lisans)
 
-## ✨ Özellikler
+## Özellikler
 
-### 📅 Takvim ve Etkinlik Yönetimi
+### Takvim ve Etkinlik Yönetimi
 - **Takvim Görünümü**: Aylık, haftalık ve günlük takvim görünümleri
 - **Etkinlik Oluşturma**: Kolay etkinlik ekleme ve düzenleme
 - **Toplantı Yönetimi**: Toplantıları organize etme ve takip etme
 - **Etkinlik Detayları**: Detaylı etkinlik bilgileri ve düzenleme
 
-### ✅ Görev Yönetimi
+###  Görev Yönetimi
 - **Görev Oluşturma**: Başlık, açıklama, öncelik ve kategori ile görev ekleme
 - **Öncelik Seviyeleri**: Düşük, orta ve yüksek öncelik seviyeleri
 - **Tekrarlayan Görevler**: Günlük, haftalık, aylık ve yıllık tekrarlama
@@ -44,54 +44,54 @@ Modern ve kullanıcı dostu bir zaman yönetimi uygulaması. Görevler, notlar, 
 - **Zaman Takibi**: Görevlere harcanan zamanı gerçek zamanlı takip
 - **Tamamlama Durumu**: Görev tamamlama ve filtreleme
 
-### 📝 Notlar
+### Notlar
 - **Not Oluşturma**: Hızlı not alma ve düzenleme
 - **Kategori Filtreleme**: Çoklu kategori seçimi ve filtreleme
 - **Renkli Kategoriler**: Görsel kategori gösterimi
 - **Arama**: Notlarda arama yapma
 
-### ⏱️ Zaman Yönetimi
+### Zaman Yönetimi
 - **Zaman Takibi**: Görevlere harcanan zamanı saniye bazında takip
 - **Zaman Blokları**: Günlük zaman planlaması ve bloklama
 - **Zaman Çizelgesi**: Haftalık zaman çizelgesi görünümü (Gantt chart benzeri)
 - **Günlük Planlama**: Günlük görev ve zaman bloğu planlaması
 - **İstatistikler**: Detaylı zaman analizi ve raporlar
 
-### 🍅 Pomodoro Tekniği
+### Pomodoro Tekniği
 - **Pomodoro Timer**: 25 dakikalık çalışma seansları
 - **Kısa Mola**: 5 dakikalık kısa molalar
 - **Uzun Mola**: 15 dakikalık uzun molalar
 - **Ses Bildirimleri**: Seans bitiş bildirimleri
 
-### 🎯 Hedefler ve Planlama
+### Hedefler ve Planlama
 - **Hedef Belirleme**: Kısa ve uzun vadeli hedefler
 - **İlerleme Takibi**: Hedef ilerleme yüzdesi
 - **Hedef Tarihi**: Hedef tamamlama tarihi belirleme
 - **Eisenhower Matrisi**: Görevleri önem/acil matrisine göre kategorize etme
 
-### 🎨 Kullanıcı Arayüzü
+### Kullanıcı Arayüzü
 - **Modern Tasarım**: Koyu tema ve sarı/amber renk paleti
 - **Responsive**: Mobil ve masaüstü uyumlu
 - **Glassmorphism**: Modern cam efekti tasarım
 - **Smooth Animations**: Akıcı geçişler ve animasyonlar
 
-### 🔒 Güvenlik
+### Güvenlik
 - **Kimlik Doğrulama**: Güvenli giriş ve kayıt sistemi
 - **Token Yönetimi**: JWT token tabanlı kimlik doğrulama
 - **Korumalı Rotalar**: Yetkilendirme kontrolü
 
-### 📊 İstatistikler ve Analiz
+### İstatistikler ve Analiz
 - **Görev İstatistikleri**: Tamamlama oranları ve trendler
 - **Zaman Analizi**: Günlük, haftalık ve aylık zaman analizi
 - **Kategori Dağılımı**: Kategori bazında zaman dağılımı
 - **Aktivite Grafikleri**: Görsel istatistik grafikleri
 
-### 🎯 Focus Mode
+###  Focus Mode
 - **Odaklanma Modu**: Dikkat dağıtıcıları engelleme
 - **Tam Ekran Modu**: Tam ekran odaklanma deneyimi
 - **Gerçek Zamanlı Takip**: Aktif görev için gerçek zamanlı zaman takibi
 
-## 🛠️ Teknolojiler
+## Teknolojiler
 
 ### Frontend Framework
 - **React 19.2.0** - Modern UI framework
@@ -115,7 +115,7 @@ Modern ve kullanıcı dostu bir zaman yönetimi uygulaması. Görevler, notlar, 
 - **Terser** - JavaScript minification
 - **TypeScript Compiler** - Type checking ve compilation
 
-## 📦 Kurulum
+## Kurulum
 
 ### Gereksinimler
 
@@ -152,7 +152,7 @@ npm run dev
 
 Uygulama `http://localhost:5173` adresinde çalışacaktır.
 
-## 🚀 Kullanım
+## Kullanım
 
 ### Development
 
@@ -184,7 +184,7 @@ npm run preview
 npm run clean
 ```
 
-## 📁 Proje Yapısı
+##  Proje Yapısı
 
 ```
 front-end/
@@ -242,7 +242,7 @@ front-end/
 - ✅ **Minification**: Terser ile JavaScript minification
 - ✅ **Asset Optimization**: Optimize edilmiş asset dosya isimlendirme
 
-## 🚢 Build ve Deployment
+##  Build ve Deployment
 
 ### Static Hosting
 
@@ -283,7 +283,7 @@ npm run build
 # dist/ klasörünü gh-pages branch'ine push edin
 ```
 
-## 🧪 Test
+## Test
 
 ```bash
 # TypeScript type kontrolü
@@ -313,46 +313,3 @@ npm run type-check
 
 Eğer port 5173 kullanılıyorsa, `vite.config.ts` dosyasında port numarasını değiştirebilirsiniz.
 
-## 🤝 Katkıda Bulunma
-
-Katkılarınızı bekliyoruz! Lütfen şu adımları izleyin:
-
-1. **Fork** yapın
-2. **Feature branch** oluşturun (`git checkout -b feature/amazing-feature`)
-3. **Commit** yapın (`git commit -m 'Add some amazing feature'`)
-4. **Push** yapın (`git push origin feature/amazing-feature`)
-5. **Pull Request** açın
-
-### Kod Standartları
-
-- TypeScript strict mode kullanın
-- ESLint kurallarına uyun
-- Component'ler için PascalCase kullanın
-- Fonksiyonlar için camelCase kullanın
-- Anlamlı commit mesajları yazın
-
-## 📄 Lisans
-
-Bu proje özel bir projedir ve lisanslanmamıştır. Tüm hakları saklıdır.
-
-## 👤 Yazar
-
-- **Proje Sahibi** - [GitHub Profili](https://github.com/kullaniciadi)
-
-## 🙏 Teşekkürler
-
-- [React](https://react.dev/) ekibine
-- [Vite](https://vitejs.dev/) ekibine
-- [Zustand](https://zustand-demo.pmnd.rs/) ekibine
-- [Tailwind CSS](https://tailwindcss.com/) ekibine
-- Tüm açık kaynak topluluğuna
-
----
-
-<div align="center">
-
-**⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın! ⭐**
-
-Made with ❤️ using React and TypeScript
-
-</div>
